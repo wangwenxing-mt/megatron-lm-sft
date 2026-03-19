@@ -1,0 +1,317 @@
+{
+    "class": "BlendedDataset",
+    "datasets": [
+        {
+            "class": "SFTDataset",
+            "dataset_path": "/workspace/20260313/bigmodel_sft_data/humaneval_like_qa_250423_dedup_with_unit_test_pass_0shot_2x/humaneval_like_qa_250423_dedup_with_unit_test_pass_0shot_2x.jsonl",
+            "num_samples": 269,
+            "index_split": "valid",
+            "random_seed": 1234,
+            "sequence_length": 4096,
+            "split": "98,2,0",
+            "split_matrix": [
+                [
+                    0,
+                    0.98
+                ],
+                [
+                    0.98,
+                    1.0
+                ],
+                null
+            ],
+            "tokenizer": {
+                "class": "SFTTokenizer",
+                "tokenizer_path": [
+                    "/workspace/20260313/bigmodel"
+                ],
+                "prompt_format": "bigmodel"
+            }
+        },
+        {
+            "class": "SFTDataset",
+            "dataset_path": "/workspace/20260313/bigmodel_sft_data/mbpp_like_qa_250423_with_unit_test_pass_0shot_2x/mbpp_like_qa_250714_with_unit_test_pass_dedup_merged_from_leetcode_0shot_1x.jsonl",
+            "num_samples": 150868,
+            "index_split": "valid",
+            "random_seed": 1234,
+            "sequence_length": 4096,
+            "split": "98,2,0",
+            "split_matrix": [
+                [
+                    0,
+                    0.98
+                ],
+                [
+                    0.98,
+                    1.0
+                ],
+                null
+            ],
+            "tokenizer": {
+                "class": "SFTTokenizer",
+                "tokenizer_path": [
+                    "/workspace/20260313/bigmodel"
+                ],
+                "prompt_format": "bigmodel"
+            }
+        },
+        {
+            "class": "SFTDataset",
+            "dataset_path": "/workspace/20260313/bigmodel_sft_data/math500_trainset_gen_rm_emoji_1x_new/math500_trainset_gen_rm_emoji_1x_new.jsonl",
+            "num_samples": 9481,
+            "index_split": "valid",
+            "random_seed": 1234,
+            "sequence_length": 4096,
+            "split": "98,2,0",
+            "split_matrix": [
+                [
+                    0,
+                    0.98
+                ],
+                [
+                    0.98,
+                    1.0
+                ],
+                null
+            ],
+            "tokenizer": {
+                "class": "SFTTokenizer",
+                "tokenizer_path": [
+                    "/workspace/20260313/bigmodel"
+                ],
+                "prompt_format": "bigmodel"
+            }
+        },
+        {
+            "class": "SFTDataset",
+            "dataset_path": "/workspace/20260313/bigmodel_sft_data/sft_checked_code/sft_checked_code.jsonl",
+            "num_samples": 15176,
+            "index_split": "valid",
+            "random_seed": 1234,
+            "sequence_length": 4096,
+            "split": "98,2,0",
+            "split_matrix": [
+                [
+                    0,
+                    0.98
+                ],
+                [
+                    0.98,
+                    1.0
+                ],
+                null
+            ],
+            "tokenizer": {
+                "class": "SFTTokenizer",
+                "tokenizer_path": [
+                    "/workspace/20260313/bigmodel"
+                ],
+                "prompt_format": "bigmodel"
+            }
+        },
+        {
+            "class": "SFTDataset",
+            "dataset_path": "/workspace/20260313/bigmodel_sft_data/sft_code/sft_code.jsonl",
+            "num_samples": 155794,
+            "index_split": "valid",
+            "random_seed": 1234,
+            "sequence_length": 4096,
+            "split": "98,2,0",
+            "split_matrix": [
+                [
+                    0,
+                    0.98
+                ],
+                [
+                    0.98,
+                    1.0
+                ],
+                null
+            ],
+            "tokenizer": {
+                "class": "SFTTokenizer",
+                "tokenizer_path": [
+                    "/workspace/20260313/bigmodel"
+                ],
+                "prompt_format": "bigmodel"
+            }
+        },
+        {
+            "class": "SFTDataset",
+            "dataset_path": "/workspace/20260313/bigmodel_sft_data/sft_math/sft_math.jsonl",
+            "num_samples": 175144,
+            "index_split": "valid",
+            "random_seed": 1234,
+            "sequence_length": 4096,
+            "split": "98,2,0",
+            "split_matrix": [
+                [
+                    0,
+                    0.98
+                ],
+                [
+                    0.98,
+                    1.0
+                ],
+                null
+            ],
+            "tokenizer": {
+                "class": "SFTTokenizer",
+                "tokenizer_path": [
+                    "/workspace/20260313/bigmodel"
+                ],
+                "prompt_format": "bigmodel"
+            }
+        },
+        {
+            "class": "SFTDataset",
+            "dataset_path": "/workspace/20260313/bigmodel_sft_data/sft_fries/sft_fries.jsonl",
+            "num_samples": 37848,
+            "index_split": "valid",
+            "random_seed": 1234,
+            "sequence_length": 4096,
+            "split": "98,2,0",
+            "split_matrix": [
+                [
+                    0,
+                    0.98
+                ],
+                [
+                    0.98,
+                    1.0
+                ],
+                null
+            ],
+            "tokenizer": {
+                "class": "SFTTokenizer",
+                "tokenizer_path": [
+                    "/workspace/20260313/bigmodel"
+                ],
+                "prompt_format": "bigmodel"
+            }
+        },
+        {
+            "class": "SFTDataset",
+            "dataset_path": "/workspace/20260313/bigmodel_sft_data/sft_misc_tasks/sft_misc_tasks.jsonl",
+            "num_samples": 106,
+            "index_split": "valid",
+            "random_seed": 1234,
+            "sequence_length": 4096,
+            "split": "98,2,0",
+            "split_matrix": [
+                [
+                    0,
+                    0.98
+                ],
+                [
+                    0.98,
+                    1.0
+                ],
+                null
+            ],
+            "tokenizer": {
+                "class": "SFTTokenizer",
+                "tokenizer_path": [
+                    "/workspace/20260313/bigmodel"
+                ],
+                "prompt_format": "bigmodel"
+            }
+        },
+        {
+            "class": "SFTDataset",
+            "dataset_path": "/workspace/20260313/bigmodel_sft_data/sft_if/sft_if.jsonl",
+            "num_samples": 24066,
+            "index_split": "valid",
+            "random_seed": 1234,
+            "sequence_length": 4096,
+            "split": "98,2,0",
+            "split_matrix": [
+                [
+                    0,
+                    0.98
+                ],
+                [
+                    0.98,
+                    1.0
+                ],
+                null
+            ],
+            "tokenizer": {
+                "class": "SFTTokenizer",
+                "tokenizer_path": [
+                    "/workspace/20260313/bigmodel"
+                ],
+                "prompt_format": "bigmodel"
+            }
+        },
+        {
+            "class": "SFTDataset",
+            "dataset_path": "/workspace/20260313/bigmodel_sft_data/gsm8k_gen_rm_emoji_1x/gsm8k_gen_rm_emoji_1x.jsonl",
+            "num_samples": 7756,
+            "index_split": "valid",
+            "random_seed": 1234,
+            "sequence_length": 4096,
+            "split": "98,2,0",
+            "split_matrix": [
+                [
+                    0,
+                    0.98
+                ],
+                [
+                    0.98,
+                    1.0
+                ],
+                null
+            ],
+            "tokenizer": {
+                "class": "SFTTokenizer",
+                "tokenizer_path": [
+                    "/workspace/20260313/bigmodel"
+                ],
+                "prompt_format": "bigmodel"
+            }
+        },
+        {
+            "class": "SFTDataset",
+            "dataset_path": "/workspace/20260313/bigmodel_sft_data/ifeval_like/ifeval_like.jsonl",
+            "num_samples": 66704,
+            "index_split": "valid",
+            "random_seed": 1234,
+            "sequence_length": 4096,
+            "split": "98,2,0",
+            "split_matrix": [
+                [
+                    0,
+                    0.98
+                ],
+                [
+                    0.98,
+                    1.0
+                ],
+                null
+            ],
+            "tokenizer": {
+                "class": "SFTTokenizer",
+                "tokenizer_path": [
+                    "/workspace/20260313/bigmodel"
+                ],
+                "prompt_format": "bigmodel"
+            }
+        }
+    ],
+    "split": "valid",
+    "weights": [
+        0.000416332999583667,
+        0.2345567927654432,
+        0.014737732985262266,
+        0.023592396976407602,
+        0.24221470475778528,
+        0.27229980472770016,
+        0.05884204694115795,
+        0.000163212999836787,
+        0.037414689962585304,
+        0.012056436987943562,
+        0.10370584789629414
+    ],
+    "size": 640006
+}

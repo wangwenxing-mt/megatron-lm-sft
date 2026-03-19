@@ -1,0 +1,10 @@
+auto_sync_up 1
+local_options -var
+local_path /Users/tachicoma/projects/Megatron-LM
+remote_host h100_test
+remote_options -var
+remote_or_local remote
+remote_path /home/tsinghua/sa/mega-latest
+remote_port 0
+ignore_path ["**/__pycache__", "*.nsys-rep", "*.ncu-rep", ".git", "docs", "tests"]
+backend sftp
